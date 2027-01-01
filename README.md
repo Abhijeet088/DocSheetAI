@@ -1,4 +1,4 @@
-# DocuSheet AI
+# DocSheet AI
 
 DocuSheet AI is a full-stack document-to-spreadsheet application built to extract structured data from images and PDFs, let users review and edit the extracted table, save reusable templates, and export the final output in spreadsheet-friendly formats.
 
